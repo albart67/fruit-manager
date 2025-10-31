@@ -1,11 +1,4 @@
-inventaire = {
-    "bananes":120,
-    "mangues": 85,
-    "ananas": 55,
-    "noix de coco":60,
-    "papayes":30
-}
-
+import json
 
 def ouvrir_inventaire(path = "inventaire.json"):
     with open(inventaire.json, 'r', encoding = 'utf-8') as fichier:
