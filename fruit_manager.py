@@ -60,3 +60,4 @@ if __name__ == "__main__":
 
     ecriture_inventaire(inventaire)
     ecriture_tresorerie(tresorerie)
+
