@@ -1,6 +1,14 @@
-def main():
-    print("Hello from fruit-manager!")
+import streamlit as st  
+from fruit_manager import *
 
+st.title("Dasboard de la plantation 🍎🍌🍇")
 
-if __name__ == "__main__":
-    main()
+inventaire = ouvrir_inventaire()
+prix = ouvrir_prix()
+tresorerie = ouvrir_tresorerie()
+
+st.header("Trésorerie actuelle")
+st.metric(label="Trésorerie disponible (euros)", value=f"{tresorerie:.2f} €")
+
+st.header("Inventaire des fruits")
+st.table(inventaire)
